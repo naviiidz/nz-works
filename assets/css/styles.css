@@ -396,6 +396,42 @@ section {
   color: var(--accent);
 }
 
+.project-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.project-keywords span {
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--highlight-bg);
+  color: var(--text-light);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.project-skill-groups {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.project-skill-group {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.project-skill-group h5 {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;
@@ -671,4 +707,17 @@ strong {
   .logo-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.pub-item p.pub-links {
+  font-weight: 600;
+}
+
+.project-card {
+  align-content: start;
+}
+
+.project-links {
+  gap: 0.5rem;
+  align-items: center;
 }

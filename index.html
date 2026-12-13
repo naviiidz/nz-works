@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Navid Zarrabi - Ph.D. Candidate in Robotics @ Toronto Metropolitan University</title>
-  <meta name="description" content="Navid Zarrabi — Robotics and applied AI researcher specializing in autonomous systems, marine robotics, and deep learning. View research, publications, and contact information.">
-  <link rel="stylesheet" href="assets/css/styles.css?v=1.4">
+  <meta name="description" content="Navid Zarrabi — Robotics researcher and PhD candidate at Toronto Metropolitan University working on autonomous marine robots, robot perception, and applied AI. Open to research and industry roles.">
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.5">
 </head>
 <body>
   <header>
     <h1>Navid Zarrabi</h1>
-    <p class="subtitle">Ph.D. Candidate @ Toronto Metropolitan University<br>Robotics and Applied AI</p>
+    <p class="subtitle">Ph.D. Candidate @ Toronto Metropolitan University<br>Robotics and Physical AI</p>
     <nav>
       <!-- <a href="index.html">Home</a> | -->
       <!-- <a href="about.html">About</a> -->
@@ -24,13 +24,15 @@
           <img src="assets/images/profile.jpg" alt="Navid Zarrabi - Ph.D. Candidate in Robotics @ Toronto Metropolitan University">
         </div>
         <div class="hero-text">
-          <p>I am a robotics and applied AI researcher specializing in automating complex tasks through advanced robotic systems and machine-learning methods. My strength lies in developing software that works reliably on real hardware and integrating sensing, intelligence, and control. I enjoy tackling challenging problems and developing novel solutions that work in practice.</p>
+          <p>I am a robotics researcher and PhD candidate in Mechanical Engineering at Toronto Metropolitan University. I build autonomous systems that sense, plan, and act in the real world. My PhD work combines robotics and AI for microplastic sensing in marine environments, including current-aware planning for autonomous surface vehicles in ROS 2/Gazebo and ultrasound-based deep learning detection. Before my PhD, I led R&amp;D on an autonomous service robot, taking it from concept to field deployment.</p>
+          <p><strong>I defend in Winter 2027 and am open to research and industry roles in robotics, computer vision, and applied AI.</strong></p>
         </div>
       </div>
       <div class="contact-links">
         <a href="mailto:navid.zarrabi@torontomu.ca">✉ Email</a>
-        <a href="https://github.com/naviiidz" target="_blank">💻 GitHub</a>
-        <a href="https://linkedin.com/in/navid-zarrabi" target="_blank">🔗 LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=H0uMWLAAAAAJ" target="_blank" rel="noopener">🎓 Google Scholar</a>
+        <a href="https://github.com/naviiidz" target="_blank" rel="noopener">💻 GitHub</a>
+        <a href="https://linkedin.com/in/navid-zarrabi" target="_blank" rel="noopener">🔗 LinkedIn</a>
       </div>
     </section>
 
@@ -43,11 +45,100 @@
           </div>
           <div class="project-copy">
             <h4>H-SPAR Simulator</h4>
-            <p>An open-source simulation framework for developing and evaluating autonomous marine robots in time-varying flow environments using ROS2 and Gazebo.</p>
+            <p>Developed an open-source ROS 2 and Gazebo simulation framework for autonomous marine robots, integrating time-varying flow fields, motion planning, particle transport, and mission evaluation.</p>
+            <div class="project-keywords" aria-label="H-SPAR keywords">
+              <span>ROS 2</span>
+              <span>Gazebo</span>
+              <span>Nav2</span>
+              <span>URDF</span>
+              <span>Python</span>
+              <span>CMake</span>
+              <span>colcon</span>
+              <span>Motion Planning</span>
+              <span>Problem Solving</span>
+              <span>Project Ownership</span>
+              <span>Technical Communication</span>
+              <span>Cross-Disciplinary Collaboration</span>
+            </div>
             <div class="project-links">
-              <a class="project-link" href="https://github.com/naviiidz/h-spar-sim.git" target="_blank" rel="noopener">GitHub</a>
+              <a class="project-link" href="https://github.com/naviiidz/h-spar-sim" target="_blank" rel="noopener">GitHub</a>
               <span class="project-separator" aria-hidden="true">|</span>
               <a class="project-link" href="https://sites.google.com/view/h-spar" target="_blank" rel="noopener">Project webpage</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://www.youtube.com/watch?v=k4fQIXT7_ig" target="_blank" rel="noopener">Video</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-media-placeholder">
+            <img src="assets/images/mpus.gif" alt="Ultrasound microplastic identification preview">
+          </div>
+          <div class="project-copy">
+            <h4>Ultrasound Microplastic Identification and Sizing</h4>
+            <p>Built a deep learning pipeline that identifies microplastic material and size from high-frequency (40 MHz) ultrasound echoes, a fast, label-free alternative to Raman and FTIR spectroscopy. A 1D CNN on echo spectra reached 97.1% particle-level accuracy over 10 random splits, and per-material size models sorted particles into four size ranges with 99–100% accuracy.</p>
+            <div class="project-keywords" aria-label="Ultrasound project keywords">
+              <span>PyTorch</span>
+              <span>1D CNN</span>
+              <span>Signal Processing</span>
+              <span>Feature Engineering</span>
+              <span>scikit-learn</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://www.nature.com/articles/s44454-026-00029-1" target="_blank" rel="noopener">Paper</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://github.com/naviiidz/hfus-mp-characterization" target="_blank" rel="noopener">GitHub</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://zenodo.org/records/18484378" target="_blank" rel="noopener">Dataset</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://sites.google.com/view/mp-detection-classification/ultrasound" target="_blank" rel="noopener">Project page</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-media-placeholder">
+            <img src="assets/gifs/afc-animation.gif" alt="Acoustic flow cytometry animation">
+          </div>
+          <div class="project-copy">
+            <h4>Real-Time Particle Identification in Acoustic Flow Cytometry</h4>
+            <p>Classified particles from single RF echoes as they flow past an ultrasound transducer (5,100 signals; PS, PMMA, glass). A two-stage pipeline filters real events from background and bubbles (gradient boosting, 99.3%), then classifies material with a compact Transformer (95.7%), matching HIVE-COTE 2 while cutting per-particle analysis time from about 56 s to 1.8 ms. Model decisions are explained with SHAP and Integrated Gradients.</p>
+            <div class="project-keywords" aria-label="Flow cytometry project keywords">
+              <span>Transformers</span>
+              <span>Time Series</span>
+              <span>SHAP</span>
+              <span>Explainable AI</span>
+              <span>Real-Time Inference</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://sites.google.com/view/mp-detection-classification/flow-cytometry" target="_blank" rel="noopener">Project page</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <span class="project-link muted-link">Paper in preparation</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-media-placeholder">
+            <img src="assets/gifs/mina-segmentation.gif" alt="MiNa SEM particle segmentation animation">
+          </div>
+          <div class="project-copy">
+            <h4>MiNa: SEM Dataset and Foundation-Model Segmentation</h4>
+            <p>Open dataset of 105 SEM micrographs with 24,781 annotated micro- and nanoplastic particles (200 nm–100 µm). Benchmarked CNN and transformer detectors (up to 82.0% AP50), and showed that prompting SAM with a fine-tuned RT-DETR detector beats zero-shot SAM and micro-SAM and transfers to external SEM datasets without retraining.</p>
+            <div class="project-keywords" aria-label="MiNa project keywords">
+              <span>Object Detection</span>
+              <span>Instance Segmentation</span>
+              <span>SAM</span>
+              <span>RT-DETR</span>
+              <span>YOLO</span>
+              <span>DINOv2</span>
+              <span>Dataset Curation</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://arxiv.org/abs/2409.13688" target="_blank" rel="noopener">Paper</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://github.com/naviiidz/MiNa-dataset" target="_blank" rel="noopener">GitHub</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://zenodo.org/records/24760961" target="_blank" rel="noopener">Dataset</a>
+              <span class="project-separator" aria-hidden="true">|</span>
+              <a class="project-link" href="https://sites.google.com/view/mp-detection-classification/sem" target="_blank" rel="noopener">Project page</a>
             </div>
           </div>
         </div>
@@ -57,7 +148,23 @@
           </div>
           <div class="project-copy">
             <h4>Autonomous Interactive Service Robot</h4>
-            <p>Developing and refining service-robot technologies with a focus on practical autonomy, perception, and field deployment.</p>
+            <p>Nik Co., 2020–2022. As Head of Robotics R&amp;D, I led a team of four mechanical, electrical, and software engineers. We developed and integrated autonomous service-robot capabilities, including navigation, perception, human–robot interaction, and hardware–software integration for real-world operation.</p>
+            <div class="project-keywords" aria-label="Service robot skills">
+              <span>ROS</span>
+              <span>SLAM</span>
+              <span>Autonomous Navigation</span>
+              <span>LiDAR</span>
+              <span>Computer Vision</span>
+              <span>Python</span>
+              <span>Linux</span>
+              <span>Hardware Integration</span>
+              <span>Problem Solving</span>
+              <span>System Integration</span>
+              <span>Troubleshooting</span>
+              <span>Team Collaboration</span>
+              <span>Technical Communication</span>
+              <span>Field Testing</span>
+            </div>
             <div class="project-links">
               <a class="project-link" href="service-robot.html">More information</a>
             </div>
@@ -96,9 +203,10 @@
             <img src="assets/images/mpus.gif" alt="MPUS GIF preview">
           </div>
           <div class="pub-item">
-            <h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=H0uMWLAAAAAJ&amp;citation_for_view=H0uMWLAAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">High-frequency ultrasound combined with deep learning enables identification and size estimation of microplastics</a></h4>
+            <h4>High-frequency ultrasound combined with deep learning enables identification and size estimation of microplastics</h4>
             <p><em>N Zarrabi, EM Strohm, H Rezvani, M Lisondra, N Yousefi, S Saeedi, ...</em></p>
             <p>npj Emerging Contaminants 2 (1), 9 | 2026</p>
+            <p class="pub-links"><a href="https://www.nature.com/articles/s44454-026-00029-1" target="_blank" rel="noopener">Paper</a> | <a href="https://github.com/naviiidz/hfus-mp-characterization" target="_blank" rel="noopener">Code</a> | <a href="https://zenodo.org/records/18484378" target="_blank" rel="noopener">Dataset</a></p>
           </div>
         </div>
         <div class="pub-row">
@@ -107,8 +215,20 @@
           </div>
           <div class="pub-item">
             <h4>H-SPAR: Hydrodynamic-aware Simulation for Particle Transport and Autonomous Robots</h4>
-            <p><em>Navid Zarrabi, Nariman Yousefi, Sajad Saeedi</em> | Under Review, 2025</p>
-            <p>Submitted 2026</p>
+            <p><em>Navid Zarrabi, Nariman Yousefi, Sajad Saeedi</em> | In revision, 2026</p>
+            <p>arXiv:2610.01985</p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2610.01985" target="_blank" rel="noopener">arXiv</a> | <a href="https://github.com/naviiidz/h-spar-sim" target="_blank" rel="noopener">Code</a> | <a href="https://sites.google.com/view/h-spar" target="_blank" rel="noopener">Project page</a></p>
+          </div>
+        </div>
+        <div class="pub-row">
+          <div class="pub-media-placeholder" aria-label="Placeholder for a future GIF or image">
+            <img src="assets/images/SEM.png" alt="SEM image from the MiNa dataset">
+          </div>
+          <div class="pub-item">
+            <h4>MiNa: A dataset of Micro- and Nanoplastic particles</h4>
+            <p><em>N Zarrabi, H Rezvani, I Mehta, C Kolios, HA Jaafar, CH Kao, S Saeedi, ...</em></p>
+            <p>arXiv preprint arXiv:2409.13688 | 2024</p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2409.13688" target="_blank" rel="noopener">arXiv</a> | <a href="https://github.com/naviiidz/MiNa-dataset" target="_blank" rel="noopener">Code</a> | <a href="https://zenodo.org/records/24760961" target="_blank" rel="noopener">Dataset</a></p>
           </div>
         </div>
         <div class="pub-row">
@@ -116,19 +236,10 @@
             <img src="assets/images/analysis_mp.jpg" alt="Analysis image for the microplastics and nanoplastics paper">
           </div>
           <div class="pub-item">
-            <h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=H0uMWLAAAAAJ&amp;citation_for_view=H0uMWLAAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener">Analysis of microplastics and nanoplastics emerged from polyethylene bags and polyethylene terephthalate bottles by an artificial intelligence-enabled tool</a></h4>
+            <h4>Analysis of microplastics and nanoplastics emerged from polyethylene bags and polyethylene terephthalate bottles by an artificial intelligence-enabled tool</h4>
             <p><em>H Rezvani, M Kapadia, J Costantino, N Zarrabi, S Saeedi, N Yousefi</em></p>
             <p>Environmental Pollution, 127453 | 2025</p>
-          </div>
-        </div>
-        <div class="pub-row">
-          <div class="pub-media-placeholder" aria-label="Placeholder for a future GIF or image">
-            <img src="assets/images/SEM.png" alt="SEM image for microplastics and nanoplastics detection">
-          </div>
-          <div class="pub-item">
-            <h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=H0uMWLAAAAAJ&amp;citation_for_view=H0uMWLAAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Morphological detection and classification of microplastics and nanoplastics emerged from consumer products by deep learning</a></h4>
-            <p><em>H Rezvani, N Zarrabi, I Mehta, C Kolios, HA Jaafar, CH Kao, S Saeedi, ...</em></p>
-            <p>arXiv preprint arXiv:2409.13688 | 2024</p>
+            <p class="pub-links"><a href="https://www.sciencedirect.com/science/article/pii/S0269749125018275" target="_blank" rel="noopener">Paper</a> | <a href="https://zenodo.org/records/24760961" target="_blank" rel="noopener">Dataset</a></p>
           </div>
         </div>
         <div class="pub-row">
@@ -136,9 +247,10 @@
             <img src="assets/images/slam-icrom.png" alt="SLAM ICRoM image for robot localization performance paper">
           </div>
           <div class="pub-item">
-            <h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=H0uMWLAAAAAJ&amp;citation_for_view=H0uMWLAAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Robot localization performance using different SLAM approaches in a homogeneous indoor environment</a></h4>
+            <h4>Robot localization performance using different SLAM approaches in a homogeneous indoor environment</h4>
             <p><em>N Zarrabi, R Fesharakifard, MB Menhaj</em></p>
             <p>2019 7th International Conference on Robotics and Mechatronics (ICRoM), 338-344 | 2019</p>
+            <p class="pub-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=H0uMWLAAAAAJ&amp;citation_for_view=H0uMWLAAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener">Google Scholar</a></p>
           </div>
         </div>
       </div>
@@ -164,7 +276,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2025 Navid Zarrabi | Toronto, Ontario, Canada | <a href="mailto:navid.zarrabi@torontomu.ca">navid.zarrabi@torontomu.ca</a></p>
+    <p>&copy; 2026 Navid Zarrabi | Toronto, Ontario, Canada | <a href="mailto:navid.zarrabi@torontomu.ca">navid.zarrabi@torontomu.ca</a></p>
   </footer>
 </body>
 </html>
