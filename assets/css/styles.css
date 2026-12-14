@@ -877,3 +877,11 @@ header:not(.site-nav) {
 .t-date { color: var(--text-light); font-size: 0.88rem; white-space: nowrap; }
 @media (max-width: 768px) { .t-row { grid-template-columns: 1fr; gap: 0.25rem; } }
 .project-media-placeholder video, .pub-media-placeholder video { width: 100%; height: 100%; object-fit: contain; display: block; background: #fff; }
+
+/* Mobile nav: wrap links so nothing is cut off */
+@media (max-width: 768px) {
+  header.site-nav { padding: 0.6rem 0.75rem; gap: 0.25rem; }
+  header.site-nav nav { flex-wrap: wrap; justify-content: center; gap: 0.1rem 0; max-width: 100%; }
+  header.site-nav nav a { font-size: 0.85rem; padding: 0.3rem 0.4rem; margin: 0; }
+}
+html, body { overflow-x: hidden; }
